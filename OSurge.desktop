@@ -1,0 +1,14 @@
+#!/usr/bin/env xdg-open
+
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=OSurge
+GenericName=Packet Crafter Lab
+Comment=Packet crafter and flood lab with traceroute; safe dry-run by default, live TX needs authorization
+Exec=x-terminal-emulator -e bash -c "sudo /usr/bin/OSurge; echo; read -n1 -r -p 'Press any key to close...'"
+Icon=/usr/share/icons/Owl.png
+Terminal=false
+Categories=OAttack;
+Keywords=OSurge;owlsec;packet;craft;flood;traceroute;;
+StartupNotify=true
